@@ -31,9 +31,3 @@ dans le dépôt.
 Le site est servi depuis `docs/` pour être publiable sur GitHub Pages sans
 configuration.
 
-## À nettoyer
-
-`js/home.js`, `js/products.js`, `js/utils.js` et `js/cart.js` ne sont chargés par
-aucune page : ce sont des restes d'une découpe en modules abandonnée. `cart.js`
-est vide et `utils.js` utilise une clé `localStorage` différente de celle
-d'`app.js`.
